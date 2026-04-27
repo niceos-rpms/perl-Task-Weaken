@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-Task-Weaken",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.06-1",
+        "old": "1.06-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-Task-Weaken",
+        "old": "perl-Task-Weaken"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.06",
+        "old": "1.06"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "Task-Weaken-1.06.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "6d31f232b73006b9f45beabec609086805dd40c3afae2ac76215a156708265dc",
+      "exists_in_core": true,
+      "new_sha256": "6d31f232b73006b9f45beabec609086805dd40c3afae2ac76215a156708265dc",
+      "old_lock_sha256": "6d31f232b73006b9f45beabec609086805dd40c3afae2ac76215a156708265dc"
+    },
+    "spec_file": "perl-Task-Weaken.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-Task-Weaken",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Task-Weaken-1.06.tar.gz",
+      "gost12": "5afdd94a58f9f0a5d3c441c0eaff7f7c48da8f76ab74a79349c57b50107664f0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Task-Weaken-1.06.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Task/Task-Weaken-1.06.tar.gz",
+      "sha256": "2383fedb9dbaef646468ea824afbf7c801076720cfba0df2a7a074726dcd66be",
+      "size": 28404,
+      "token": "https://cpan.metacpan.org/modules/by-module/Task/Task-Weaken-1.06.tar.gz",
+      "wanted": "Task-Weaken-1.06.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Task-Weaken",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.06-1",
+    "name": "perl-Task-Weaken",
+    "release": "1",
+    "version": "1.06"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Task-Weaken.spec",
+    "gost12": "728a8b091aae6f457b3f28e4d686a0db535b9ded91e82aa227a1c48d57a426c1",
+    "preprocessed_sha256": "9ee3d9697f33c0a8061b535bfce64d679f7dfe51d768d5453fa772244f9b1927",
+    "sha256": "6d31f232b73006b9f45beabec609086805dd40c3afae2ac76215a156708265dc"
+  }
+}
